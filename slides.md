@@ -36,7 +36,9 @@ layout: center
 - **Model**: The mathematical engine (weights & architecture) trained on data. <br><span class="opacity-50 text-sm">e.g. Transformer, ResNet</span>
 - **LLM**: A model trained on massive text data to predict and generate language. <br><span class="opacity-50 text-sm">e.g. GPT-4, Claude 3.5</span>
 - **Agent**: An AI system enabled with tools and agency to achieve goals. <br><span class="opacity-50 text-sm">e.g. Devin, Cline</span>
+- **Tools**: Capabilities (functions) an AI can execute to interact with the outside world. <br><span class="opacity-50 text-sm">e.g. Web Search, File System, API calls</span>
 - **Agentic System**: A compound system where multiple agents or components work together. <br><span class="opacity-50 text-sm">e.g. CrewAI, LangGraph</span>
+- **MCP (Model Context Protocol)**: An open standard connecting AI assistants to systems/data. <br><span class="opacity-50 text-sm">e.g. Claude Desktop + GitHub MCP Server</span>
 
 
 ---
@@ -50,6 +52,7 @@ The "IT JUST WORKS" Era.
 - **Origin**: Popularized by Andrej Karpathy (early 2024) - *"I just write prompts and code happens. It's a vibe."*
 - **The Shift**: Moving from writing syntax to curating behavior.
 - **Tools**: Cursor, GitHub Copilot, Claude 3.5 Sonnet.
+- **Platforms**: Lovable, v0.dev, Bolt.new.
 
 
 <div class="mt-8 text-xl font-serif italic opacity-80">
